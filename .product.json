@@ -1,0 +1,17 @@
+{
+ "repo": "swap-check",
+ "dist": "soi-swap-check",
+ "tool": "swap_check",
+ "version": "0.1.0",
+ "domain": "slm",
+ "study_date": "2026-12-20",
+ "slug": "adapt-or-prompt",
+ "headline": "In simulation, small tests, source overlap and idle GPUs could mislead swaps",
+ "description": "In simulation, small tests, source overlap and idle GPUs could mislead swaps. From a Science of Insight case study.",
+ "topics": [
+  "fine-tuning",
+  "small-language-models",
+  "science-of-insight"
+ ],
+ "case_url": "https://insight.agenticstandardmodel.ai/slm/2026-12-20/case/"
+}
