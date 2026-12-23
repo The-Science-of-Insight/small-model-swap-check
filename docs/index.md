@@ -1,22 +1,24 @@
-# swap-check
+# small-model-swap-check
 
-[![CI](https://github.com/The-Science-of-Insight/swap-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/swap-check/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-swap-check.svg)](https://pypi.org/project/soi-swap-check/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/swap-check/blob/main/LICENSE)
+[![CI](https://github.com/The-Science-of-Insight/small-model-swap-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/small-model-swap-check/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-small-model-swap-check.svg)](https://pypi.org/project/soi-small-model-swap-check/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/small-model-swap-check/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **In simulation, small tests, source overlap and idle GPUs could mislead swaps.**
 
 swap_check is a Python tool. Given each model's right-or-wrong results on the same held-out items, and optionally source groups, training overlap and confidence, it returns the accuracy difference with intervals, a margin verdict, overlap warnings and a routed system's accuracy, plus an annual cost comparison with break-even volume. Use it before replacing a hosted model. Tested only in simulation.
 
+In its case study, and in the docstring below, this tool is called `swap_check`. Import it as `small_model_swap_check`.
+
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Small-model fine-tuning case study (2026-12-20): [overview](https://insight.agenticstandardmodel.ai/slm/2026-12-20/case/) · [paper](https://insight.agenticstandardmodel.ai/slm/2026-12-20/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/slm/2026-12-20/software/) · [research log](https://insight.agenticstandardmodel.ai/slm/2026-12-20/log/).
+Small-model fine-tuning case study (2026-12-20): [overview](https://insight.agenticstandardmodel.ai/slm/2026-12-20/case/) · [paper](https://insight.agenticstandardmodel.ai/slm/2026-12-20/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/slm/2026-12-20/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/slm/2026-12-20/case/graph/).
 
 ## Install
 
 ```bash
-pip install soi-swap-check
+pip install soi-small-model-swap-check
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import swap_check
+import small_model_swap_check
 ```
 
 ```bash
-swap-check --help          # or: python -m swap_check --help
+small-model-swap-check --help          # or: python -m small_model_swap_check --help
 ```
 
 | Function |
@@ -41,6 +43,10 @@ swap-check --help          # or: python -m swap_check --help
 | `break_even(one_time, horizon_years, hosted_per_item, local_per_item)` |
 | `check(small, hosted, margin=0.03, groups=None, seen=None, conf=None, route_share=None, boot=2000, seed=0)` |
 | `cost_compare(hourly_items, sat_per_hour, feasible_frac, headroom, hour_price, hosted_per_item, one_time=0.0, horizon_years=3.0, fallback_share=0.0, min_inst=1, max_inst=None)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -114,7 +120,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/swap-check/](https://the-science-of-insight.github.io/swap-check/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/small-model-swap-check/](https://the-science-of-insight.github.io/small-model-swap-check/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 

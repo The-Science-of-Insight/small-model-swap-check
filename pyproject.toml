@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "soi-swap-check"
+name = "soi-small-model-swap-check"
 version = "0.1.0"
 description = "In simulation, small tests, source overlap and idle GPUs could mislead swaps. From a Science of Insight case study; tested in simulation."
 readme = "README.md"
@@ -28,19 +28,19 @@ dependencies = ["numpy>=1.24"]
 pandas = ["pandas>=1.5"]
 test = ["pytest>=7", "pytest-xdist>=3", "pandas>=1.5"]
 docs = ["mkdocs-material>=9.5"]
-dev = ["soi-swap-check[test,docs]", "build>=1.2", "twine>=5", "ruff>=0.5"]
+dev = ["soi-small-model-swap-check[test,docs]", "build>=1.2", "twine>=5", "ruff>=0.5"]
 
 [project.scripts]
-swap-check = "swap_check.__main__:run"
+small-model-swap-check = "small_model_swap_check.__main__:run"
 
 [project.urls]
-Homepage = "https://github.com/The-Science-of-Insight/swap-check"
-Documentation = "https://the-science-of-insight.github.io/swap-check/"
+Homepage = "https://github.com/The-Science-of-Insight/small-model-swap-check"
+Documentation = "https://the-science-of-insight.github.io/small-model-swap-check/"
 "Case study" = "https://insight.agenticstandardmodel.ai/slm/2026-12-20/case/"
-Issues = "https://github.com/The-Science-of-Insight/swap-check/issues"
+Issues = "https://github.com/The-Science-of-Insight/small-model-swap-check/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/swap_check"]
+packages = ["src/small_model_swap_check"]
 
 [tool.hatch.build.targets.sdist]
 include = ["src", "tests", "benchmarks", "docs", "README.md", "LICENSE", "CHANGELOG.md", "mkdocs.yml"]

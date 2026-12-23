@@ -1,6 +1,8 @@
 {
- "repo": "swap-check",
- "dist": "soi-swap-check",
+ "repo": "small-model-swap-check",
+ "dist": "soi-small-model-swap-check",
+ "module": "small_model_swap_check",
+ "old_repo": "swap-check",
  "tool": "swap_check",
  "version": "0.1.0",
  "domain": "slm",

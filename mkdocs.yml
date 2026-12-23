@@ -1,8 +1,8 @@
-site_name: swap-check
+site_name: small-model-swap-check
 site_description: "In simulation, small tests, source overlap and idle GPUs could mislead swaps"
-site_url: https://the-science-of-insight.github.io/swap-check/
-repo_url: https://github.com/The-Science-of-Insight/swap-check
-repo_name: The-Science-of-Insight/swap-check
+site_url: https://the-science-of-insight.github.io/small-model-swap-check/
+repo_url: https://github.com/The-Science-of-Insight/small-model-swap-check
+repo_name: The-Science-of-Insight/small-model-swap-check
 theme:
   name: material
   features: [content.code.copy]

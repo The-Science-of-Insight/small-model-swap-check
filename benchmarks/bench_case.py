@@ -1,7 +1,7 @@
 """Benchmark case for swap_check: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import swap_check as tool
+import small_model_swap_check as tool
 
 SIZES = {"small": 200, "large": 5000}
 

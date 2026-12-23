@@ -12,7 +12,7 @@ import numpy as np
 import pytest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-import swap_check as sc  # noqa: E402
+import small_model_swap_check as sc  # noqa: E402
 inv = load_study()  # noqa: E402
 
 SAVED = json.load(open(os.path.join(HERE, "results.json")))["results"]
